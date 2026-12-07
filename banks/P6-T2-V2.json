@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "P6-T2-V2",
+  "name": "P6 Term 2 Vocab 2",
+  "topic": "Going places & sensory words",
+  "grade": "P6",
+  "term": "T2",
+  "vocab": "V2",
+  "source": {
+    "file": "1000274940.jpg",
+    "verifiedAgainstImage": true,
+    "publicationApproved": false
+  },
+  "records": [
+    {
+      "id": "1",
+      "answer": "suitcase",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "a large, rectangular container with a handle, for carrying clothes and possessions while travelling",
+      "examples": [
+        "Will you keep your eye on my suitcase while I go to get the tickets?"
+      ]
+    },
+    {
+      "id": "2",
+      "answer": "survive",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to continue to live, especially after coming close to dying or being destroyed or after being in a difficult or threatening situation",
+      "examples": [
+        "The baby was born with a heart problem and only survived for a few hours."
+      ]
+    },
+    {
+      "id": "3",
+      "answer": "hurry",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to move or do things more quickly than normal",
+      "examples": [
+        "After spending her lunch hour shopping, she hurried back to work."
+      ]
+    },
+    {
+      "id": "4",
+      "answer": "set off",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "phrasal verb",
+      "definition": "to start on a trip",
+      "examples": [
+        "Matthew and his crew have set off on another week-long trip."
+      ]
+    },
+    {
+      "id": "5",
+      "answer": "reach",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to arrive at a place",
+      "examples": [
+        "They finally reached the coast after five weeks sailing."
+      ]
+    },
+    {
+      "id": "6",
+      "answer": "destination",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "the place where someone is going or where something is being sent",
+      "examples": [
+        "We arrived at our destination tired and hungry."
+      ]
+    },
+    {
+      "id": "7",
+      "answer": "view",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "what you can see from a particular place",
+      "examples": [
+        "The view from the top of the mountain is breathtaking."
+      ]
+    },
+    {
+      "id": "8",
+      "answer": "carry",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to hold something or someone",
+      "examples": [
+        "Would you like me to carry your bag for you?"
+      ]
+    },
+    {
+      "id": "9",
+      "answer": "journey",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "a long trip from one place to another",
+      "examples": [
+        "She gave the children some sweets to chew on during the long car journey."
+      ]
+    },
+    {
+      "id": "10",
+      "answer": "extraordinary",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "wonderful; unusual",
+      "examples": [
+        "She was an extraordinary woman, and no one will ever forget her."
+      ]
+    },
+    {
+      "id": "11",
+      "answer": "appetizing",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "to describe food that looks or smells delicious",
+      "examples": [
+        "The chef carefully arranged the colourful vegetables on the plate, creating an appetizing display that made mouths water."
+      ]
+    },
+    {
+      "id": "12",
+      "answer": "nauseating",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "causing a feeling of sickness or disgust",
+      "examples": [
+        "The nauseating smell of rotten eggs lingered in the kitchen, making it difficult to stay inside."
+      ]
+    },
+    {
+      "id": "13",
+      "answer": "bland",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "lacking flavour or excitement; plain",
+      "examples": [
+        "The bland soup had no spices or vegetables in it, making it taste boring.",
+        "The bland white walls in the room needed some colourful posters to make them more interesting."
+      ]
+    },
+    {
+      "id": "14",
+      "answer": "aromatic",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "having a pleasant smell",
+      "examples": [
+        "The aromatic scent of fresh cookies baking in the oven filled the house."
+      ]
+    },
+    {
+      "id": "15",
+      "answer": "rancid",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "tasting or smelling unpleasant because of not being fresh",
+      "examples": [
+        "The rancid milk in the fridge made the whole kitchen smell awful."
+      ]
+    }
+  ]
+}

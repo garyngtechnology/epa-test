@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "P6-T2-V1",
+  "name": "P6 Term 2 Vocab 1",
+  "topic": "Let's get technical & sensory words",
+  "grade": "P6",
+  "term": "T2",
+  "vocab": "V1",
+  "source": {
+    "file": "1000274939.jpg",
+    "verifiedAgainstImage": true,
+    "publicationApproved": false
+  },
+  "records": [
+    {
+      "id": "1",
+      "answer": "program",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "a set of instructions that tells a computer how to do something",
+      "examples": [
+        "She has written a program to find words that frequently occur together."
+      ]
+    },
+    {
+      "id": "2",
+      "answer": "chat",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to talk in a friendly way",
+      "examples": [
+        "She chats with her mother on the phone every day."
+      ]
+    },
+    {
+      "id": "3",
+      "answer": "connect",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to link to",
+      "examples": [
+        "All the buildings are connected by walkways."
+      ]
+    },
+    {
+      "id": "4",
+      "answer": "improve",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to make better",
+      "examples": [
+        "I thought the best way to improve my French was to live in France."
+      ]
+    },
+    {
+      "id": "5",
+      "answer": "repair",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to fix",
+      "examples": [
+        "He recommended a local company that repairs computers."
+      ]
+    },
+    {
+      "id": "6",
+      "answer": "hidden",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "out of sight",
+      "examples": [
+        "There were hidden microphones in the room to record their conversation."
+      ]
+    },
+    {
+      "id": "7",
+      "answer": "trap",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n.",
+      "definition": "a device for catching, holding",
+      "examples": [
+        "We set traps to try to control the mice."
+      ]
+    },
+    {
+      "id": "8",
+      "answer": "set up",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "phrasal verb",
+      "definition": "to put up or to build; to formally establish",
+      "examples": [
+        "They've set up a fund for victims of the earthquake."
+      ]
+    },
+    {
+      "id": "9",
+      "answer": "approach",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "v.",
+      "definition": "to come near",
+      "examples": [
+        "We could see the train approaching in the distance."
+      ]
+    },
+    {
+      "id": "10",
+      "answer": "blurry",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "difficult to see clearly",
+      "examples": [
+        "As she woke up from her nap, her vision was still blurry, making it difficult to read the clock on the nightstand."
+      ]
+    },
+    {
+      "id": "11",
+      "answer": "vivid",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "bright; producing powerful feelings or strong, clear images in mind",
+      "examples": [
+        "The artist painted a vivid sunset with colours so bright they seemed to jump off the canvas.",
+        "The vivid dreams she had often felt more real than her waking hours."
+      ]
+    },
+    {
+      "id": "12",
+      "answer": "rough",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "not smooth",
+      "examples": [
+        "The hiker's hands are rough from years of climbing."
+      ]
+    },
+    {
+      "id": "13",
+      "answer": "damp",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "slightly wet, especially in a way that is not pleasant or comfortable",
+      "examples": [
+        "The damp towel hung heavily on the rack, still wet from yesterday's shower."
+      ]
+    },
+    {
+      "id": "14",
+      "answer": "hustle and bustle",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "n. phr.",
+      "definition": "noise and activity",
+      "examples": [
+        "We wanted to get away from the hustle and bustle of the city."
+      ]
+    },
+    {
+      "id": "15",
+      "answer": "earsplitting",
+      "alternatives": [],
+      "promptType": "meaning",
+      "partOfSpeech": "adj.",
+      "definition": "very loud",
+      "examples": [
+        "The earsplitting roar of the jet engine made conversation impossible."
+      ]
+    }
+  ]
+}
